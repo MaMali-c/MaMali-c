@@ -1,3 +1,5 @@
+![Mohammad Ali Shamshiri | Chemical engineering, scientific computing, machine learning, simulation and optimization](./github-profile-banner.jpeg)
+
 ## Hi there 👋
 
 <!--
